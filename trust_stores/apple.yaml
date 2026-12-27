@@ -1,8 +1,8 @@
 platform: APPLE
-version: iOS 26, iPadOS 26, macOS 26, tvOS 26, visionOS 26 and watchOS 26
-url: https://support.apple.com/en-us/126047
-date_fetched: 2025-12-28
-trusted_certificates_count: 156
+version: iOS 17.4, iPadOS 17.4, macOS 14.4, tvOS 17.4, visionOS 1.1 and watchOS 10.4
+url: https://support.apple.com/en-us/121728
+date_fetched: 2026-12-27
+trusted_certificates_count: 153
 trusted_certificates:
 - subject_name: AAA Certificate Services
   fingerprint: d7a7a0fb5d7e2731d771e9484ebcdef71d5f0c3e0a2948782bc83ee0ea699ef4
@@ -28,28 +28,6 @@ trusted_certificates:
   fingerprint: 18ce6cfe7bf14e60b2e347b8dfe868cb31d02ebb3ada271569f50343b46db3a4
 - subject_name: Amazon Root CA 4
   fingerprint: e35d28419ed02025cfa69038cd623962458da5c695fbdea3c22b0bfb25897092
-- subject_name: Apple Platform Bootstrap ECC Root CA - G1
-  fingerprint: 5fbd45b0303b6247e410328864b795bf91f44856be6cbd8d1949ff60a6f51908
-- subject_name: Apple Platform Code Signing ECC Root CA - G1
-  fingerprint: 559e1c5406885233cab74780e22766a4f476d717892e6277903397a8172cd42d
-- subject_name: Apple Platform Code Signing RSA Root CA - G1
-  fingerprint: 0cb9124cadff41d02701f59b477d71e2690b38add9f524c49bbed0140ad9b9ec
-- subject_name: Apple Platform Developer ECC Root CA - G1
-  fingerprint: 99dad8412ff1155b12759717aef5a31e6e089e357539faca3d57e138018493b3
-- subject_name: Apple Platform Developer RSA Root CA - G1
-  fingerprint: 8174fdd9db62e04dd18f17d1224406c7a2cc8d5db5816f3dc7f5e900047e7fb7
-- subject_name: Apple Platform ECC Root CA - G1
-  fingerprint: 2aa219a1df9e699c513e3304224c0695ab0bc244bf3334f7b1ee8db12e16ae9b
-- subject_name: Apple Platform Multipurpose ECC Root CA - G1
-  fingerprint: ffe0e2fab9a71c9dc927b3211efbb315bb0048b1e8a6621947b2b10363051c2f
-- subject_name: Apple Platform Multipurpose RSA Root CA - G1
-  fingerprint: fa760b953dfd935ca420ba9baa5f07067fad4449b5554b9418cbdd12e0a56eda
-- subject_name: Apple Platform RSA Root CA - G1
-  fingerprint: 5a5044783b2cc790a92d68a59e1eee167108b204f060a8378d539016f4670bc9
-- subject_name: Apple Platform TLS ECC Root CA - G1
-  fingerprint: f5fcc6d6d0e17d462cb2c9f0d08826bd87f10175523766da26c2ceb6460cf7a2
-- subject_name: Apple Platform TLS RSA Root CA - G1
-  fingerprint: 49baca97e0d741a4b1b695ee9bdc859f431de9714884f674e97f43707a61f92d
 - subject_name: Apple Root CA
   fingerprint: b0b1730ecbc7ff4505142c49f1295e6eda6bcaed7e2c68c5be91b5a11001f024
 - subject_name: Apple Root CA - G2
@@ -70,6 +48,8 @@ trusted_certificates:
   fingerprint: 81a9088ea59fb364c548a6f85559099b6f0405efbf18e5324ec9f457ba00112f
 - subject_name: Autoridad de Certificacion Firmaprofesional CIF A62634068
   fingerprint: 04048028bf1f2864d48f9ad4d83294366a828856553f3b14303f90147f5d40ef
+- subject_name: Baltimore CyberTrust Root
+  fingerprint: 16af57a9f676b0ab126095aa5ebadef22ab31119d644ac95cd4b93dbf3f26aeb
 - subject_name: Buypass Class 2 Root CA
   fingerprint: 9a114025197c5bb95d94e63d55cd43790847b646b23cdf11ada4a00eff15fb48
 - subject_name: Buypass Class 3 Root CA
@@ -102,6 +82,8 @@ trusted_certificates:
   fingerprint: fe7696573855773e37a95e7ad4d9cc96c30157c15d31765ba9b15704e1ae78fd
 - subject_name: Chambers of Commerce Root - 2008
   fingerprint: 063e4afac491dfd332f3089b8542e94617d893d7fe944e10a7937ee29d9693c0
+- subject_name: Cisco Root CA 2048
+  fingerprint: 8327bc8c9d69947b3de3c27511537267f59c21b9fa7b613fafbccd53b7024000
 - subject_name: ComSign Global Root CA
   fingerprint: 2605875afcc176b2d66dd66a995d7f8d5ebb86ce120d0e7e9e7c6ef294a27d4c
 - subject_name: D-TRUST Root CA 3 2013
@@ -110,8 +92,6 @@ trusted_certificates:
   fingerprint: 49e7a442acf0ea6287050054b52564b650e4f49e42e348d6aa38e039e957b1c1
 - subject_name: D-TRUST Root Class 3 CA 2 EV 2009
   fingerprint: eec5496b988ce98625b934092eec2908bed0b0f316c2d4730c84eaf1f3d34881
-- subject_name: Developer ID Certification Authority
-  fingerprint: 7afc9d01a62f03a2de9637936d4afe68090d2de18d03f29c88cfb0b1ba63587f
 - subject_name: DigiCert Assured ID Root CA
   fingerprint: 3e9099b5015e8f486c00bcea9d111ee721faba355a89bcf1df69561e3dc6325c
 - subject_name: DigiCert Assured ID Root G2
@@ -126,14 +106,6 @@ trusted_certificates:
   fingerprint: 31ad6648f8104138c738f39ea4320133393e3a18cc02296ef97c2ac9ef6731d0
 - subject_name: DigiCert High Assurance EV Root CA
   fingerprint: 7431e5f4c3c1ce4690774f0b61e05440883ba9a01ed00ba6abd7806ed3b118cf
-- subject_name: DigiCert SMIME ECC P384 Root G5
-  fingerprint: e8e8176536a60cc2c4e10187c3befca20ef263497018f566d5bea0f94d0c111b
-- subject_name: DigiCert SMIME RSA4096 Root G5
-  fingerprint: 90370d3efa88bf58c30105ba25104a358460a7fa52dfc2011df233a0f417912a
-- subject_name: DigiCert TLS ECC P384 Root G5
-  fingerprint: 018e13f0772532cf809bd1b17281867283fc48c6e13be9c69812854a490c1b05
-- subject_name: DigiCert TLS RSA4096 Root G5
-  fingerprint: 371a00dc0533b3721a7eeb40e8419e70799d2b0a0f2c1d80693165f7cec4ad75
 - subject_name: DigiCert Trusted Root G4
   fingerprint: 552f7bdcf1a7af9e6ce672017f4f12abf77240c78e761ac203d1d9d20ac89988
 - subject_name: Entrust Root Certification Authority
@@ -151,13 +123,21 @@ trusted_certificates:
 - subject_name: GLOBALTRUST 2020
   fingerprint: 9a296a5182d1d451a2e37f439b74daafa267523329f90f9a0d2007c334e23c9a
 - subject_name: GTS Root R1
+  fingerprint: 2a575471e31340bc21581cbd2cf13e158463203ece94bcf9d3cc196bf09a5472
+- subject_name: GTS Root R1
   fingerprint: d947432abde7b7fa90fc2e6b59101b1280e0e1c7e4e40fa3c6887fff57a7f4cf
 - subject_name: GTS Root R2
   fingerprint: 8d25cd97229dbf70356bda4eb3cc734031e24cf00fafcfd32dc76eb5841c7ea8
+- subject_name: GTS Root R2
+  fingerprint: c45d7bb08e6d67e62e4235110b564e5f78fd92ef058c840aea4e6455d7585c60
+- subject_name: GTS Root R3
+  fingerprint: 15d5b8774619ea7d54ce1ca6d0b0c403e037a917f131e8a04e1e6b7a71babce5
 - subject_name: GTS Root R3
   fingerprint: 34d8a73ee208d9bcdb0d956520934b4e40e69482596e8b6f73c8426b010a6f48
 - subject_name: GTS Root R4
   fingerprint: 349dfa4058c5e263123b398ae795573c4e1313c83fe68f93556cd5e8031b3c7d
+- subject_name: GTS Root R4
+  fingerprint: 71cca5391f9e794b04802530b363e121da8a3043bb26662fea4dca7fc951a4bd
 - subject_name: GeoTrust Primary Certification Authority - G2
   fingerprint: 5edb7ac43b82a06a8761e8d7be4979ebf2611f7dd79bf91c1c6b566a219ed766
 - subject_name: Global Chambersign Root - 2008
@@ -168,6 +148,8 @@ trusted_certificates:
   fingerprint: 2cabeafe37d06ca22aba7391c0033d25982952c453647349763a3ab5ad6ccf69
 - subject_name: GlobalSign
   fingerprint: b085d70b964f191a73e4af0d54ae7a0e07aafdaf9b71dd0862138ab7325a24a2
+- subject_name: GlobalSign
+  fingerprint: bec94911c2955676db6c0a550986d76e3ba005667c442c9762b4fbb773de228c
 - subject_name: GlobalSign
   fingerprint: cbb522d7b7f127ad6a0113865bdf1cd4102e7d0759af635a7cf4720dc963c53b
 - subject_name: GlobalSign Root CA
@@ -220,6 +202,8 @@ trusted_certificates:
   fingerprint: 88f438dcf8ffd1fa8f429115ffe5f82ae1e06e0c70c375faad717b34a49e7265
 - subject_name: "NetLock Arany (Class Gold) F\u0151tan\xFAs\xEDtv\xE1ny"
   fingerprint: 6c61dac3a2def031506be036d2a6fe401994fbd13df9c8d466599274c446ec98
+- subject_name: Network Solutions Certificate Authority
+  fingerprint: 15f0ba00a3ac7af3ac884c072b1011a077bd77c097f40164b2f8598abd83860c
 - subject_name: OISTE WISeKey Global Root GA CA
   fingerprint: 41c923866ab4cad6b7ad578081582e020797a6cbdf4fff78ce8396b38937d7f5
 - subject_name: OISTE WISeKey Global Root GB CA
@@ -264,10 +248,10 @@ trusted_certificates:
   fingerprint: e44ddb7952261f15005cd60c1d0c38c18cbfd17c273a31f8ed4c8f53e2685f32
 - subject_name: Sectigo Public Time Stamping Root R46
   fingerprint: 4941b001b8a97e961b7817c9d9e960ec4b056bfc915a8c1aabf6ef6b3ac046a5
+- subject_name: Secure Global CA
+  fingerprint: 4200f5043ac8590ebb527d209ed1503029fbcbd41ca1b506ec27f15ade7dac69
 - subject_name: SecureTrust CA
   fingerprint: f1c1b50ae5a20dd8030ec9f6bc24823dd367b5255759b4e71b61fce9f7375d73
-- subject_name: Security Communication ECC RootCA1
-  fingerprint: e74fbda55bd564c473a36b441aa799c8a68e077440e8288b9fa1e50e4bbaca11
 - subject_name: Security Communication RootCA2
   fingerprint: 513b2cecb810d4cde5dd85391adfc6c2dd60d87bb736d2b521484aa47a0ebef6
 - subject_name: Starfield Class 2 Certification Authority
@@ -294,6 +278,12 @@ trusted_certificates:
   fingerprint: 242b69742fcb1e5b2abf98898b94572187544e5b4d9911786573621f6a74b82c
 - subject_name: TeliaSonera Root CA v1
   fingerprint: dd6936fe21f8f077c123a1a521c12224f72255b73e03a7260693e8a24b0fa389
+- subject_name: TrustCor ECA-1
+  fingerprint: 5a885db19c01d912c5759388938cafbbdf031ab2d48e91ee15589b42971d039c
+- subject_name: TrustCor RootCert CA-1
+  fingerprint: d40e9c86cd8fe468c1776959f49ea774fa548684b6c406f3909261f4dce2575c
+- subject_name: TrustCor RootCert CA-2
+  fingerprint: 0753e940378c1bd5e3836e395daea5cb839e5046f1bd0eae1951cf10fec7c965
 - subject_name: Trustwave Global Certification Authority
   fingerprint: 97552015f5ddfc3c8788c006944555408894450084f100867086bc1a2bb58dc8
 - subject_name: Trustwave Global ECC P256 Certification Authority
@@ -304,6 +294,10 @@ trusted_certificates:
   fingerprint: 4ff460d54b9c86dabfbcfc5712e0400d2bed3fbc4d4fbdaa86e06adcd2a9ad7a
 - subject_name: USERTrust RSA Certification Authority
   fingerprint: e793c9b02fd8aa13e21c31228accb08119643b749c898964b1746d46c3d4cbd2
+- subject_name: VeriSign Class 3 Public Primary Certification Authority - G5
+  fingerprint: 9acfab7e43c8d880d06b262a94deeee4b4659989c3d0caf19baf6405e41ab7df
+- subject_name: Visa Information Delivery Root CA
+  fingerprint: c57a3acbe8c06ba1988a83485bf326f2448775379849de01ca43571af357e74b
 - subject_name: XRamp Global Certification Authority
   fingerprint: cecddc905099d8dadfc5b1d209b737cbe2c18cfb2c10c0ff0bcf0d3286fc1aa2
 - subject_name: certSIGN ROOT CA
