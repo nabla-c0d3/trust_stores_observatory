@@ -81,18 +81,28 @@ class AppleTrustStoreFetcher(StoreFetcherInterface):
             page_content = response.read()
         parsed_page = BeautifulSoup(page_content, "html.parser")
 
-        # The page contains links to the root certificates page for each version of iOS/macOS - find the latest one
+        # The page contains links to the root certificates page for each version of iOS/macOS - find the latest one.
+        # The link lives in the "Current Root Store" section. The h2's parent spans the whole article, so walk the
+        # h2's siblings until the next h2 to stay within the section.
         current_root_store_h2_tag = parsed_page.find("h2", text="Current Root Store")
         assert current_root_store_h2_tag
 
-        current_section = current_root_store_h2_tag.parent
-        assert current_section
-
-        for p_tag in current_section.find_all("p"):
-            if "List of available root certificates in" in p_tag.text:
-                os_and_version = p_tag.text.split("List of available root certificates in")[1].strip()
-                trust_store_path = p_tag.a["href"]
-                trust_store_url = urljoin(cls._INDEX_PAGE_URL, trust_store_path)
-                return os_and_version, trust_store_url
+        for sibling in current_root_store_h2_tag.next_siblings:
+            if getattr(sibling, "name", None) == "h2":
+                # Reached the next section
+                break
+            if not hasattr(sibling, "find_all"):
+                # Text nodes and other non-tag siblings
+                continue
+            for link in sibling.find_all("a"):
+                link_text = link.text.strip()
+                if "List of available root certificates in" in link_text:
+                    version = link_text.split("List of available root certificates in")[1].strip()
+                elif "Root store version" in link_text:
+                    version = link_text.split("Root store version")[1].strip()
+                else:
+                    continue
+                trust_store_url = urljoin(cls._INDEX_PAGE_URL, link["href"])
+                return version, trust_store_url
 
         raise ValueError(f"Could not find the store URL at {cls._INDEX_PAGE_URL}")
