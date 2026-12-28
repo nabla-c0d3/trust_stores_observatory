@@ -1,5 +1,5 @@
 beautifulsoup4==4.9.3
-cryptography>=45,<46
+cryptography>=51,<52
 pyjks==20.0.0
 pyyaml==6.0.2
 
